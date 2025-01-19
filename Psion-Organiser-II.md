@@ -30,5 +30,6 @@ In 1989, Psion introduced models with a 4-line display. The LZ model featured 32
 | 13 | LZ64	| 64K | 64K | 4x20 |
 
 # Sources
-[jaapsch.net/psion](https://www.jaapsch.net/psion/)
-[jaapsch.net/psion/models](https://www.jaapsch.net/psion/models.htm)
+https://www.jaapsch.net/psion/
+https://www.jaapsch.net/psion/models.htm
+https://en.wikipedia.org/wiki/Psion_Organiser
