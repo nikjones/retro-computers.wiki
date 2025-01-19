@@ -14,7 +14,9 @@ In 1989, Psion introduced models with a 4-line display. The LZ model featured 32
 ## Check Model of Psion Organiser II
 - Open CALC
 - Type following command
+
     CALC:PEEKB(-24) 
+
 - Press EXE                
 - You will see a number displayed:-
 
