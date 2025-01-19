@@ -9,6 +9,7 @@ In 1989, Psion introduced models with a 4-line display. The LZ model featured 32
 | Model | s/n | Status | Acquired |
 |-------|-----|--------|----------|
 | Psion Organiser II CM | | working | 14/10/2024 |
+| Psion Organiser II XP | | | |
 
 # Tricks & Tips
 ## Check Model of Psion Organiser II
