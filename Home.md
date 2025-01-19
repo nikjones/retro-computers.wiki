@@ -18,7 +18,7 @@ wiki/Epson-HX%E2%80%9020
   - [Psion Organiser II](/Psion%20Organiser%20II/README.md)
   - 
 - Desktops
-  - [Oric Atmos](/Oric%20Atmos/README.md)
+  - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
 
 
