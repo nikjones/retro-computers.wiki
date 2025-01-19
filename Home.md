@@ -2,11 +2,10 @@ Welcome to the vintage-computers wiki!
 
 Welcome to the vintage-computers wiki! AKA Nik's Vintage Computers
 
-# Vintage Computers
 Just a place to keep all the information, trick, tips, code examples 
 have for a small number of viintage Computers
 
-## My Vintage Computers
+# My Vintage Computers
 
 In no particular order
 - Laptops
@@ -22,7 +21,7 @@ In no particular order
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
 
-## Wishlist
+# Wishlist
 - Sinclair Spctrums
 - Sam Coupe
 - Amstrad CPC
