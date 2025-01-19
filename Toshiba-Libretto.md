@@ -9,9 +9,9 @@ The Libretto, meaning "booklet" in Italian, is a series of subnotebook computers
 - Dimensions 210mm×132mm×35mm
 - Mass 950g
 # My Collecton
-| Model | s/n | Status |
-|-------|-----|--------|
-| Toshiba Libretto 110CT | | partially working - some keys on keyboard not working |
+| Model | s/n | Status | Acquired |
+|-------|-----|--------|----------|
+| Toshiba Libretto 110CT | | partially working - some keys on keyboard not working | 24/04/2024 |
 
 # Sources
 https://en.wikipedia.org/wiki/Toshiba_Libretto
