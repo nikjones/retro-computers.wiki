@@ -15,7 +15,7 @@ In no particular order
 wiki/Epson-HX%E2%80%9020
   - Toshiba Libretto 110CT
 - PDAs
-  - [Psion Organiser II](/Psion%20Organiser%20II/README.md)
+  - [Psion Organiser II](Psion-Organiser-II)
   - 
 - Desktops
   - [Oric Atmos](Oric-Atmos)
