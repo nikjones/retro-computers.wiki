@@ -6,9 +6,9 @@ Most Organisers were produced with English menus and error messages. However, ve
 In 1989, Psion introduced models with a 4-line display. The LZ model featured 32K of RAM, while the LZ64 model offered 64K (32K plus two 16K RAM banks). Although visually similar to earlier models, the newer versions had a slightly taller screen. These models were all multi-lingual, typically offering English alongside French and German. A Scandinavian version included English, Swedish, and Danish language options.
 
 # My Collection
-| Model | s/n | Status |
-|-------|-----|--------|
-| Psion Organiser II CM | | working |
+| Model | s/n | Status | Acquired |
+|-------|-----|--------|----------|
+| Psion Organiser II CM | | working | 14/10/2024 |
 
 # Tricks & Tips
 ## Check Model of Psion Organiser II
