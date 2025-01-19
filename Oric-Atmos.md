@@ -1,5 +1,9 @@
 # History
+# My Computers
 
-# My Collecton
+| Model | s/n | Status | Acquired |
+|-------|-----|--------|----------|
+| Oric Atmos | | | 18/10/2024 |
 
-Acquired 18/10/2024
+# Sources
+https://en.wikipedia.org/wiki/Oric_(computer)
