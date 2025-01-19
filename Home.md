@@ -13,7 +13,8 @@ In no particular order
   - [Epson HX-20](Epson-HX%E2%80%9020) (6 ish of which 3 working))
   - [Toshiba Libretto](Toshiba-Libretto) 110CT
 - PDAs
-  - [Psion Organiser II](Psion-Organiser-II)
+  - Psion
+    - [Psion Organiser II](Psion-Organiser-II)
   - [3Com Pilot III](Palm-Pilot)
 - Desktops
   - [Oric Atmos](Oric-Atmos)
