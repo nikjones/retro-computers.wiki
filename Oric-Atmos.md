@@ -1,5 +1,3 @@
-# Oric Atmos
+# History
 
-## History
-
-## My Collecton
+# My Collecton
