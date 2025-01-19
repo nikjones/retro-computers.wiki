@@ -12,3 +12,7 @@ The Libretto, meaning "booklet" in Italian, is a series of subnotebook computers
 | Model | s/n | Status |
 |-------|-----|--------|
 | Toshiba Libretto 110CT | | partially working - some keys on keyboard not working |
+
+# Sources
+https://en.wikipedia.org/wiki/Toshiba_Libretto
+https://www.computinghistory.org.uk/det/39871/Toshiba-Libretto-110CT/
