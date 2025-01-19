@@ -16,6 +16,8 @@ In no particular order
   - [3Com Pilot III](Palm-Pilot)
   - [Psion Organiser II](Psion-Organiser-II)
   - [Psion Series 3a](Psion-Series-3)
+  - [Psion Series 5](Psion-Series-5)
+  - [Psion Series 5mx](Psion-Series-5)
 - Desktops
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
