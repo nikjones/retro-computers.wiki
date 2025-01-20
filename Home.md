@@ -1,12 +1,8 @@
-Welcome to the vintage-computers wiki!
-
 Welcome to the vintage-computers wiki! AKA Nik's Vintage Computers
 
-Just a place to keep all the information, trick, tips, code examples 
-have for a small number of viintage Computers
+Just a place to keep all the information, trick, tips, code examples I have for a small number of vintage computers
 
 # My Vintage Computers
-
 In no particular order
 - Laptops
   - [Epson HX-20](Epson-HX%E2%80%9020)
