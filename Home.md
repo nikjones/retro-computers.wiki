@@ -22,14 +22,15 @@ In no particular order
   - Apple IIcx (not working - bad drive?)
 
 # Wishlist
-- Sinclair Spctrums
+- Sinclair Spectrums
 - Sam Coupe
 - Amstrad CPC
 - BBC Model B
 - Apple Macs
 - Palm Pilots
-- Psion 3s
-- Psion Revo & Revo Pro
+- Psion Series 3s
+- Psiom Series 5mx Pro
 - Psion Series 7
+- Psion Revo & Revo Pro
 - Epson PX-4 & PX-8
 - Toshiba Librettos
