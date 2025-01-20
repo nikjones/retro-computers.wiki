@@ -28,6 +28,8 @@ In no particular order
 - BBC Model B
 - Apple Macs
 - Palm Pilots
-- Psion 3 & 5s
+- Psion 3s
+- Psion Revo & Revo Pro
+- Psion Series 7
 - Epson PX-4 & PX-8
 - Toshiba Librettos
