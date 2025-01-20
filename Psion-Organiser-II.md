@@ -35,3 +35,4 @@ In 1989, Psion introduced models with a 4-line display. The LZ model featured 32
 (https://www.retrocoding.uk/psion/)
 (https://www.jaapsch.net/psion/models.htm)
 (https://en.wikipedia.org/wiki/Psion_Organiser)
+(https://organiser2.com/viewtopic.php?t=4)
