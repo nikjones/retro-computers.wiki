@@ -29,7 +29,7 @@ In no particular order
 - Apple Macs
 - Palm Pilots
 - Psion Series 3s
-- Psiom Series 5mx Pro
+- Psion Series 5mx Pro
 - Psion Series 7
 - Psion Revo & Revo Pro
 - Epson PX-4 & PX-8
