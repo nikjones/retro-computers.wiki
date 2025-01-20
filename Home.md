@@ -30,3 +30,4 @@ In no particular order
 - Psion Revo & Revo Pro
 - Epson PX-4 & PX-8
 - Toshiba Librettos
+- Nokia N800
