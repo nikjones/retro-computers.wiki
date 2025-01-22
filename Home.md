@@ -17,7 +17,7 @@ In no particular order
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
 ## 'Modern' Vintage
-- The Spectrum
+- [The Spectrum](The-Spectrum)
 # Wishlist
 - Sinclair Spectrums
 - Sam Coupe
