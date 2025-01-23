@@ -1,3 +1,9 @@
+# History
+# My Computers
+
+| Model | s/n | Status | Acquired |
+|-------|-----|--------|----------|
+| The Spectrum | | working | 22/01/2025 |
 
 
 
