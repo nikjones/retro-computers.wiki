@@ -3,4 +3,4 @@
 
 
 
-[WoS](https://worldofspectrum.net/)
+[World Of Spectrum](https://worldofspectrum.net/)
