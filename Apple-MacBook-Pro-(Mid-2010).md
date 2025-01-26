@@ -10,4 +10,4 @@ L3 Cache: 3MB
 Memory: 8GB
 Boot ROM Version: MBP61.005D.800
 SMC Version (system): 158f17
-Serial Number: W8041668AGu/
+Serial Number: W8041668AGU
