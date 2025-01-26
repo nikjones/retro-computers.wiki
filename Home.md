@@ -8,7 +8,7 @@ In no particular order
   - [Apple MacBook]()
   - [Apple Macbook]()
   - [Apple Macbook Pro]()
-  - [Apple MacBook Pro (Mid 2010)](Apple-MacBook-Pro-(Mid-2010)
+  - [Apple MacBook Pro (Mid 2010)](Apple-MacBook-Pro-(Mid-2010))
   - [Epson HX-20](Epson-HX%E2%80%9020)
   - [Toshiba Libretto](Toshiba-Libretto) 110CT
 - PDAs
