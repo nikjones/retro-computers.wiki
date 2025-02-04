@@ -16,6 +16,7 @@ In no particular order
   - [Psion Organiser II](Psion-Organiser-II)
   - [Psion Series 3a](Psion-Series-3)
   - [Psion Series 5](https://github.com/nikjones/vintage-computers/wiki/Psion-Series-5-&-5mx#psion-series-5)
+  - [Psion Series 5 Special Edition](https://github.com/nikjones/vintage-computers/wiki/Psion-Series-5-&-5mx#psion-series-5-special-edition)
   - [Psion Series 5mx](https://github.com/nikjones/vintage-computers/wiki/Psion-Series-5-&-5mx#psion-series-5mx)
 - Desktops
   - [Oric Atmos](Oric-Atmos)
