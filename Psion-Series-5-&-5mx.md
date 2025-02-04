@@ -60,8 +60,9 @@ Sound  Microphone for digital sound recording. External buttons for record, stop
 # My Computers
 | Model | s/n | Status | Acquired |
 |-------|-----|--------|----------|
-| Psion 5 | | working | 23/01/2025 |
-| Psion 5mx | | working | 23/01/2025 |
+| Psion Series 5 | | working | 23/01/2025 |
+| Psion Series 5 Special Edition | | working | 04/02/2025 |
+| Psion Series 5mx | | working | 23/01/2025 |
 # Sources
 [Computing History - Psion Series 5](https://www.computinghistory.org.uk/det/5300/Psion-Series-5/)
 [Computing History - Psion Series 5mx](https://www.computinghistory.org.uk/det/34737/Psion-Series-5mx/)
