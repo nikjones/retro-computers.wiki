@@ -17,6 +17,9 @@ Size  170 x 90 x 23mm
 Weight  354g (12.5oz) with batteries 
 Screen  16 grey scale 640 x 240 pixels, touch sensitive screen. 
 Sound  Microphone for digital sound recording. External buttons for record, stop/play and rewind and for silencing alarms. Internal speaker. 
+
+## Psion Series 5 Special Edition
+In Green!
  
 ## Psion Series 5mx
 The Psion Series 5 was a PDA (Personal Digital Assistant) from Psion. It came in two main variants, the Series 5 (launched in 1997) and the Series 5mx (1999). The Series 5mx had a faster processor, clearer screen, and updated software. There was also a rare Series 5mx Pro, which differed only in having the operating system loaded into RAM and was therefore upgradeable. Ericsson marketed a rebadged version of the Series 5mx called the MC218.
