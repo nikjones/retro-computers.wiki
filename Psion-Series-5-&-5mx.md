@@ -58,6 +58,7 @@ Screen  16 grey scale 640 x 240 pixels, touch sensitive screen.
 Sound  Microphone for digital sound recording. External buttons for record, stop/play and rewind and for silencing alarms. Internal speaker. 
 # Model Comparison
 | | Psion Series 5 | Psion Series 5 Special Edition | Psion Series 5MX |
+|-|----------------|--------------------------------|------------------|
 | Release Date | June 1997 | September 1997 | January 2001 |
 | CPU Speed | 18.432Mhz | 18.432Mhz | 36.864Mhz |
 | Memory | 4MB | 8MB | 32MB |
