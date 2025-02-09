@@ -1,8 +1,8 @@
-Welcome to the vintage-computers wiki! AKA Nik's Vintage Computers
+Welcome to the retro-computers wiki! AKA Nik's Retro Computers
 
-Just a place to keep all the information, trick, tips, code examples I have for a small number of vintage computers
+Just a place to keep all the information, trick, tips, code examples I have for a small number of retro computers
 
-# My Vintage Computers
+# My Retro Computers
 In no particular order
 - Laptops
   - [Apple MacBook]()
@@ -21,6 +21,7 @@ In no particular order
 - Desktops
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
+  - ZX Spectrum
 ## 'Modern' Vintage
 - [The Spectrum](The-Spectrum)
 # Wishlist
