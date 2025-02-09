@@ -21,8 +21,9 @@ In no particular order
 - Desktops
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
+  - Apple Mac mini
   - ZX Spectrum
-## 'Modern' Vintage
+## 'Modern' Retro
 - [The Spectrum](The-Spectrum)
 # Wishlist
 - Sinclair Spectrums
