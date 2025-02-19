@@ -24,6 +24,7 @@ In no particular order
   - [Oric Atmos](Oric-Atmos)
   - Apple IIcx (not working - bad drive?)
   - Apple Mac mini
+  - [Sinclair QL](Sinclair-QL)
   - ZX Spectrum
 ## 'Modern' Retro
 - [The Spectrum](The-Spectrum)
