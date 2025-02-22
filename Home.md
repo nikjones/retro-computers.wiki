@@ -5,11 +5,14 @@ Just a place to keep all the information, trick, tips, code examples I have for 
 # My Retro Computers
 In no particular order
 - Laptops
-  - [Apple MacBook]()
-  - [Apple Macbook]()
-  - [Apple Macbook Pro]()
-  - [Apple MacBook Pro (Mid 2010)](Apple-MacBook-Pro-(Mid-2010))
-  - [Apple MacBook Air 13" (Mid 2012)](Apple-Macbook-Air-(Mid-2012))
+  - Apple
+    - [Apple MacBook]()
+    - [Apple Macbook]()
+    - [Apple Macbook Pro]()
+    - [Apple MacBook Pro (Mid 2010)](Apple-MacBook-Pro-(Mid-2010))
+    - [Apple MacBook Air 13" (Mid 2012)](Apple-Macbook-Air-(Mid-2012))
+    - [Apple MacBook Pro M1 14" (2021)](Apple-Macbook-Pro-M1-(2021))
+    - [Apple MacBook Air M2 14"] 
   - [Epson HX-20](Epson-HX%E2%80%9020)
   - [Toshiba Libretto](Toshiba-Libretto) 110CT
 - PDAs
