@@ -15,3 +15,5 @@
 | eMate 300 | 25 MHz ARM 710a | 1 MB dynamic RAM 2 MB flash RAM	| 2.1 | 1997-03-07 to 1998-02-27 | mini-laptop form factor | 
 | MessagePad 2000 | 162 MHz StrongARM 110 | 1 MB dynamic RAM 4 MB flash RAM | 2.1 | 1997-03-24 to 1998-02-27 | final form factor |
 | MessagePad 2100 | 162 MHz StrongARM 110 | 4 MB dynamic RAM 4 MB flash RAM |  2.1 | 1997-11-07 to 1998-02-27 | final model |
+
+source [https://apple.fandom.com/wiki/MessagePad])
