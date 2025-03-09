@@ -1,4 +1,5 @@
 # My Computers
-
-ZX Spectrum
-ZX Spectrum +3
+| Model | s/n | Status | Acquired |
+|-------|-----|--------|----------|
+| ZX Spectrum | | | |
+| ZX Spectrum +3 | | Working | |
