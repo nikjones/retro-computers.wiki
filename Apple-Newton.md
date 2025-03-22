@@ -2,6 +2,7 @@
 | Model | s/n | Status | Acquired |
 |-------|-----|--------|----------|
 | Apple Newton MessagePad 100 | | tbc | 19/02/2025 |
+| Apple Newton MessagePad 110 | | Working | 19/03/2025 |
 
 
 # Model Versions
