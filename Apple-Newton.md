@@ -3,7 +3,7 @@
 |-------|-----|--------|----------|
 | Apple Newton MessagePad 100 | | working | 19/02/2025 |
 | Apple Newton MessagePad 110 | | working | 19/03/2025 |
-
+| Apple Newton MessagePad 110 | | working | 28/03/2025 |
 
 # Model Versions
 | Model | Processor | Memory | Newton OS  | Released | Notes |
